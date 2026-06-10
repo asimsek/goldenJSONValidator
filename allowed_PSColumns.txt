@@ -1,0 +1,54 @@
+# Accepted OMS HLT prescale-column values, one per line.
+# Exact matches are used by default.
+# Wildcards with * and ? are supported.
+# Regex is supported with prefix re:
+#
+# Examples:
+# 0
+# 1
+# Physics*
+# re:^Physics.*
+
+# Replace these with the allowed column names or numeric indices from OMS:
+2p0E34+ZeroBias+HLTPhysics
+2p00E+34+ZeroBias+HLTPhysics
+2p0E34+HLTPhysics
+2p0E34+ZeroBias
+HLTPhysics+ZeroBias
+
+2p3E34
+2p2E34
+2p20E+34
+2p1E34
+2p10E+34
+2p05E34
+2p0E34
+2p00E+34
+1p95E34
+1p9E34
+1p85E34
+1p8E34+ZeroBias+HLTPhysics
+1p8E34+ZeroBias
+1p8E34+HLTPhysics
+1p8E34
+1p7E34
+1p70E+34
+1p6E34
+1p60E+34
+1p5E34
+1p50E+34
+1p4E34
+1p40E+34
+1p3E34
+1p30E+34
+1p2E34
+1p20E+34
+1p1E34
+1p10E+34
+1p0E34
+0p9E34
+9p00E+33
+0p8E34
+0p7E34
+0p6E34
+
